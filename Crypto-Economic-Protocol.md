@@ -15,6 +15,6 @@ We have the following agents performing different tasks on the protocol:
 
 ## Transaction Life-Cycle:
 
-    1. Property title bought in real life, transferred in the real life official registry.
-    2. Property use limited to previous owner for his/her entire life
-    3. Rent collected starting from current owner's passing.
+* Property title bought in real life, transferred in the real life official registry.
+* Property use limited to previous owner for his/her entire life
+* Rent collected starting from current owner's passing.
