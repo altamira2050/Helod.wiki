@@ -27,3 +27,4 @@ The service is based on a simple transaction process:
 
 * After the sellers passing, buyers gain full rights to the property
 * The property can be sold or rented
+* The economic cycle is completed
