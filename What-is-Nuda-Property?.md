@@ -12,6 +12,7 @@ Our service is based on a simple transaction process:
 * Property owners sell their flat to buyers at a discount that decreases with age
 * By selling Nuda, on average the seller gets up to two times more money than with a reverse mortgage.
 
+<img align="right" height="100" alt="Screenshot from 2020-04-20 19-36-17" src="https://user-images.githubusercontent.com/20560366/79782450-67732880-833f-11ea-8422-beaf49de283d.png">
 
-* Property owners sell the Nuda title of their home, keeping exclusive lifelong usufruct
-* After the owner's demise, the usufruct extinguishes, and the buyer/s regains whole control of the property.    
+* Elders keep living home for the rest of their lives with full legal guarantees
+* They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
