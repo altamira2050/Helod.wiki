@@ -23,4 +23,4 @@ We have the following agents performing different tasks on the protocol:
 * The _Seller_ demands liquid from the pool in exchange for tokens
 * Rent collected starting from current owner's passing
 
-## Questions:
+## Open Questions:
