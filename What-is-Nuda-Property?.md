@@ -5,7 +5,7 @@ pieces of legal property:
 * _Nuda property_, which provides the rest of ownership rights besides usufruct. 
 
 ## Transaction Basics
-Our service is based on a simple transaction process: 
+The service is based on a simple transaction process: 
 
 ***
 
@@ -22,3 +22,9 @@ Our service is based on a simple transaction process:
 * They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
 
 ***
+
+<img align="right" height="100" alt="Screenshot from 2020-04-20 19-47-49" src="https://user-images.githubusercontent.com/20560366/79782733-d8b2db80-833f-11ea-8c6a-015adb8320ee.png">
+
+* Elders keep living home for the rest of their lives with full legal guarantees
+* They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
+
