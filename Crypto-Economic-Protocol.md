@@ -15,6 +15,12 @@ We have the following agents performing different tasks on the protocol:
 
 ## Transaction Life-Cycle:
 
-* Property title bought in real life, transferred in the real life official registry.
-* Property use limited to previous owner for his/her entire life
-* Rent collected starting from current owner's passing.
+* Nuda Property title bought in real life, transferred in the real life official registry
+* Nuda Property title tokenized by the _minter_
+* All tokens are initially transferred to the _seller_
+* The _minter_ is forced to buy some of the tokens (e.g. 20%) in order to have an incentive to sell the property in the future
+* Property use limited to previous owner (the _Seller_) for his/her entire life
+* The _Seller_ demands liquid from the pool in exchange for tokens
+* Rent collected starting from current owner's passing
+
+## Questions:
