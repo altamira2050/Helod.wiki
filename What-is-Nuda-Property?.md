@@ -11,4 +11,4 @@ Our service is based on a simple transaction:
 
 ## Pricing
 * The price the buyer pays for a Nuda Property will always be lower than the market value of its underlying full property
-* The “discount” the _seller_ grants, can be thought of as the payment of an implicit rent tuned-in to fair open market rates
+* The “discount” the _seller_ grants, can be thought of as the payment of an implicit rent tuned-in to open market rates
