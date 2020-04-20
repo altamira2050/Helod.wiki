@@ -13,3 +13,10 @@
 <p align="center">
 <img width="500" alt="Payout_W" src="https://user-images.githubusercontent.com/20560366/79779024-ef563400-8339-11ea-955d-e0e1abe4da4e.png">
 </p>
+
+* Using mortality statistics, we can now compute the distribution of returns from the above example property:
+
+<p align="center">
+<img width="500" alt="PayoutDist_W" src="https://user-images.githubusercontent.com/20560366/79779603-ec0f7800-833a-11ea-8eeb-ce05a416d4e3.pn">
+</p>
+
