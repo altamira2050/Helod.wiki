@@ -9,17 +9,10 @@ The service is based on a simple transaction process:
 
 ***
 
-<img align="right" height="100" alt="Screenshot from 2020-04-20 19-36-17" src="https://user-images.githubusercontent.com/20560366/79781738-3e05cd00-833e-11ea-9ab1-c84f9d3e2c22.png">
+<img align="left" height="100" alt="Screenshot from 2020-04-20 19-36-17" src="https://user-images.githubusercontent.com/20560366/79782450-67732880-833f-11ea-8422-beaf49de283d.png">
 
-* After the sellers passing, buyers gain full rights to the property
-* The property can be sold or rented
-
-***
-
-<img align="right" height="100" alt="Screenshot from 2020-04-20 19-36-17" src="https://user-images.githubusercontent.com/20560366/79782450-67732880-833f-11ea-8422-beaf49de283d.png">
-
-* Elders keep living home for the rest of their lives with full legal guarantees
-* They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
+* The seller sells their nuda property to buyers at a discount that decreases with age
+* By selling Nuda, on average elders get up to two times more money than with a reverse mortgage
 
 ***
 
@@ -29,3 +22,8 @@ The service is based on a simple transaction process:
 * They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
 
 ***
+
+<img align="left" height="100" alt="Screenshot from 2020-04-20 19-36-17" src="https://user-images.githubusercontent.com/20560366/79781738-3e05cd00-833e-11ea-9ab1-c84f9d3e2c22.png">
+
+* After the sellers passing, buyers gain full rights to the property
+* The property can be sold or rented
