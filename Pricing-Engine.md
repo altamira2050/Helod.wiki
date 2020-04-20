@@ -6,5 +6,5 @@
 </p>
 * Once the discount is obtained, we can illustrate how the Payout of the investor would change for each maturity scenario
 <p align="center">
-<img width="500" alt="Payout" src="https://user-images.githubusercontent.com/20560366/79778814-a56d4e00-8339-11ea-9d3b-baece784f25b.png">
+<img width="500" alt="Payout_W" src="https://user-images.githubusercontent.com/20560366/79779024-ef563400-8339-11ea-955d-e0e1abe4da4e.png">
 </p>
