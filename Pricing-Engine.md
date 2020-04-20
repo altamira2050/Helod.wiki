@@ -4,9 +4,11 @@
 
 * Using actuarial calculations and taking into account the life-expectancy statistics of the _seller_, the pricing engine computes what 'discount' needs to be applied in order for the operation to yield a given targeted expected return.
 
+
 <p align="center">
 <img width="500" alt="pricEng_W" src="https://user-images.githubusercontent.com/20560366/79779012-ebc2ad00-8339-11ea-9042-e79294ce3f37.png">
 </p>
+
 
 * Once the discount is obtained, we can illustrate how the Payout of the buyer would change for each maturity scenario. The green line in the figure below represents the CAGR for the buyer, whereas the pink area represents the probability mass at each _seller_'s decease scenario
 
