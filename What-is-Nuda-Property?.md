@@ -28,3 +28,4 @@ The service is based on a simple transaction process:
 * Elders keep living home for the rest of their lives with full legal guarantees
 * They are full owners of usufruct for life as shown in the public registry, and can't be evicted  
 
+***
