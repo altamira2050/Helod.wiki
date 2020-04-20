@@ -7,7 +7,8 @@ pieces of legal property:
 ## Transaction Basics
 Our service is based on a simple transaction process: 
 
-![Screenshot from 2020-04-20 19-31-48](https://user-images.githubusercontent.com/20560366/79781383-aef8b500-833d-11ea-9544-9b2c841d6adf.png)
+<img align="left" width="500" alt="Screenshot from 2020-04-20 19-31-48" src="https://user-images.githubusercontent.com/20560366/79781383-aef8b500-833d-11ea-9544-9b2c841d6adf.png">
+asdfasdfasd
 
 
 * Property owners sell the Nuda title of their home, keeping exclusive lifelong usufruct
