@@ -14,10 +14,10 @@ It is organically the best solution in the market in mathematical terms, as expr
 * The platform is operated on by a DAO, in open transparent terms.
 
 **What**
-A robust real-estate backed central bank.
+* A robust real-estate backed central bank.
 
-Players in the service:
-* Underwriters: They underwrite the operations, in return for the governance coins and fees.
-* Sellers: They commit nuda equity into the system, in return for currency.
-* Savers: They commit currency into the system, in return for equity in the system, and long term currency appreciation.
+### Players in the service:
+* **Underwriters**: They underwrite the operations, in return for the governance coins and fees.
+* **Sellers**: They commit nuda equity into the system, in return for currency.
+* **Savers**: They commit currency into the system, in return for equity in the system, and long term currency appreciation.
 
