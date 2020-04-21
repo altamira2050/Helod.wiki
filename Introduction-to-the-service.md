@@ -1,14 +1,15 @@
 
 ### AIM
-Our project aims to introduce a new financial paradigm for users aged 65 years and above wishing to turn the equity of their home into cash. 
+Our project aims to introduce a new financial paradigm for home owners wishing to turn the equity of their home into cash. 
+We consider elderly population as a key target user, currently under-served by banking.
 <br />
 ### PROJECT
-We propose an ethical “home equity 4 cash” exchange program. It is built from the ground up on the benefits of the state-of-the art in crowd-funding, actuarial data science, and cryptographical smart contracts. 
+We propose an ethical “home equity 4 cash” exchange program. It is built from the ground up on open blockchain technology, actuarial data science, and decentralized governance. 
 <br />
 
 ### **Why** 
-* With the proposed gradual equity release scheme, users are better protected against inflation, and receive a price up to 8X higher than a reverse mortgage. 
-It is organically the best solution in the market in mathematical terms, as expressed by the Net Present Value of expected cashflow returns compared with banking alternatives.   
+* Users receive terms up to 5X+ higher than a reverse mortgage and other debt based banking alternatives.
+
 
 ### **How**
 * Pooling nuda equity into a smart-fund structure, we are able to fully diversify duration risk, and produce reliable returns. With index-tracking returns and lower risk, we are able to improve the prices offered to elders, creating a virtuous win win cycle between seller and buyer. 
