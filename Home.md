@@ -6,8 +6,8 @@ The proposed system delivers break-through payoff improvements in comparison to 
 <br />
 
 ### Sections:
-* Introduction: https://github.com/altamira2050/Helod/wiki/Introduction-to-the-service
-* Crypto economic protocol: https://github.com/altamira2050/Helod/wiki/Crypto-Economic-Protocol
-* What is Nuda propiedad?: https://github.com/altamira2050/Helod/wiki/What-is-Nuda-Property%3F
-* Pricing Engine: https://github.com/altamira2050/Helod/wiki/Pricing-Engine
-* Pools of Nuda Properties: https://github.com/altamira2050/Helod/wiki/Pools-of-Nuda-Properties
+1. Introduction: https://github.com/altamira2050/Helod/wiki/Introduction-to-the-service
+2. Crypto economic protocol: https://github.com/altamira2050/Helod/wiki/Crypto-Economic-Protocol
+3. What is Nuda propiedad?: https://github.com/altamira2050/Helod/wiki/What-is-Nuda-Property%3F
+4. Pricing Engine: https://github.com/altamira2050/Helod/wiki/Pricing-Engine
+5. Pools of Nuda Properties: https://github.com/altamira2050/Helod/wiki/Pools-of-Nuda-Properties
